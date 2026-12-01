@@ -1,0 +1,10 @@
+build/
+build-*/
+android-build/
+*.apk
+*.aab
+CMakeLists.txt.user*
+CMakeCache.txt
+CMakeFiles/
+*.user
+*.user.*
